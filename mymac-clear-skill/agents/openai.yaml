@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mac 磁盘清理报告"
+  short_description: "安全扫描 Mac 空间并生成可操作的 HTML 报告"
+  default_prompt: "Use $mymac-clear-skill to scan my Mac and create a safe HTML disk-cleanup report."
