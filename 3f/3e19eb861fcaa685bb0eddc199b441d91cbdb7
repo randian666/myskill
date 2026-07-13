@@ -1,0 +1,29 @@
+mymac-clear-skill/agents/openai.yaml
+  s_8a0f3c0a8116a2::t_0bce2bca8da383 1-4
+mymac-clear-skill/scripts/macos_cleanup_report.py
+  s_809b6663aaaa88::t_4af6f14d22c4dc 1-169
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.3",
+  "base_commit_sha": "3f3e19eb861fcaa685bb0eddc199b441d91cbdb7",
+  "prompts": {},
+  "sessions": {
+    "s_809b6663aaaa88": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fbaf97ca-d1af-4180-b418-269f48d56fc8",
+        "model": "glm-5.2"
+      },
+      "human_author": "xun <xun2.liu@ly.com>"
+    },
+    "s_8a0f3c0a8116a2": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f596b-ddf9-7ff0-9836-ea23757fefe5",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "xun <xun2.liu@ly.com>"
+    }
+  }
+}
